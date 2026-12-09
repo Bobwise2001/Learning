@@ -1,0 +1,1 @@
+sw $s7, 5($0)   # write $s7 to memory word 5

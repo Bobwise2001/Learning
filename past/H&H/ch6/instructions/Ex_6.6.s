@@ -1,0 +1,1 @@
+    lw $s3, 1($0)   #read memory word 1 into $s3
